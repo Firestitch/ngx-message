@@ -10,6 +10,11 @@ import { MatButton } from '@angular/material/button';
 
 @Component({
     selector: 'fs-message-dialog',
+    // Test hooks (@firestitch/test, guide/fs-hooks.md): a message shown as a dialog, named by its type
+    host: {
+        'data-fs': 'message-dialog',
+        '[attr.data-fs-name]': 'data?.type',
+    },
     templateUrl: './message-dialog.component.html',
     styleUrls: ['./message-dialog.component.css'],
     changeDetection: ChangeDetectionStrategy.OnPush,

@@ -7,6 +7,11 @@ import { FsMessage } from '../../services/message.service';
 
 @Component({
   selector: 'fs-message',
+  // Test hooks (@firestitch/test, guide/fs-hooks.md): a banner, named by its type
+  host: {
+    'data-fs': 'message',
+    '[attr.data-fs-name]': 'type',
+  },
   templateUrl: './message.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
   standalone: true,

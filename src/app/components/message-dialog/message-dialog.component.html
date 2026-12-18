@@ -4,7 +4,7 @@
     <span>{{ data.options.title }}</span>
   </div>
   <mat-dialog-content>
-    <div class="message" [innerHTML]="data.message"></div>
+    <div class="message" data-fs-part="message" [innerHTML]="data.message"></div>
   </mat-dialog-content>
   <mat-dialog-actions>
     @if (!data.options.buttons) {
